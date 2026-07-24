@@ -10,9 +10,16 @@
     "test": "tsx test/engine.test.ts",
     "demo": "tsx src/cli.ts"
   },
-  "keywords": ["regex", "interpreter", "parser", "typescript", "education"],
+  "keywords": [
+    "regex",
+    "interpreter",
+    "parser",
+    "typescript",
+    "education"
+  ],
   "license": "MIT",
   "devDependencies": {
+    "@types/node": "^26.1.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   }
