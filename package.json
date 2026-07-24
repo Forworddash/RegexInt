@@ -1,0 +1,19 @@
+{
+  "name": "regexint",
+  "version": "0.1.0",
+  "description": "A small regex interpreter written in TypeScript (tokenizer -> parser -> backtracking matcher)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx test/engine.test.ts",
+    "demo": "tsx src/cli.ts"
+  },
+  "keywords": ["regex", "interpreter", "parser", "typescript", "education"],
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
